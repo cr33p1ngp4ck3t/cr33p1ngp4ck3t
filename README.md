@@ -29,9 +29,6 @@
 <div align="center"> 
   <h2>Github Stats</h2>
   <br/>
-  <img src="https://nirzak-streak-stats.vercel.app?user=cr33p1ngp4ck3t&theme=monokai&hide_border=true">
-  <br/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cr33p1ngp4ck3t&theme=monokai&show_icons=true&hide_border=true&layout=compact">
+    <a href="https://awesome-github-stats.azurewebsites.net/index.html??cardType=level&theme=monokai&fontFamily=&preferLogin=false">    <img  alt="cr33p1ngp4ck3t's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/cr33p1ngp4ck3t?cardType=level&theme=monokai&fontFamily=Anybody&preferLogin=false" />  </a>
   <br/>
 </div>
