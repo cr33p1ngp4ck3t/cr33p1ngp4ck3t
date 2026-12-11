@@ -79,9 +79,9 @@ const cr33p1ngp4ck3t = {
 
 <div align="center">
 
-<a href="https://awesome-github-stats.azurewebsites.net/index.html?cardType=level&theme=monokai&fontFamily=Anybody&preferLogin=false">
+<!-- <a href="https://awesome-github-stats.azurewebsites.net/index.html?cardType=level&theme=monokai&fontFamily=Anybody&preferLogin=false">
   <img alt="cr33p1ngp4ck3t's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/cr33p1ngp4ck3t?cardType=level&theme=monokai&fontFamily=Anybody&preferLogin=false" />
-</a>
+</a> -->
 
 <br/><br/>
 
@@ -89,7 +89,7 @@ const cr33p1ngp4ck3t = {
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cr33p1ngp4ck3t&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=cr33p1ngp4ck3t&theme=tokyo-night&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
 
 </div>
 
