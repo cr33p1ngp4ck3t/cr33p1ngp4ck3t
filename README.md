@@ -37,14 +37,6 @@ const cr33p1ngp4ck3t = {
 
 ---
 
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=cr33p1ngp4ck3t&theme=cyberpunk&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies" />
-</div>
-
----
-
 ## ⚡ Tech Arsenal
 
 <div align="center">
