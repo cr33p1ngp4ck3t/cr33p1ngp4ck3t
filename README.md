@@ -28,12 +28,10 @@
 ```ts
 const cr33p1ngp4ck3t = {
   alias: "cr33p1ngp4ck3t",
-  vibe: "shipping clean UIs by day, hacking Linux & GenAI by night",
   mainStack: ["Next.js", "TypeScript", "Tailwind CSS", "Python", "C"],
   currentlyLevelingUp: ["Cloud Computing", "Generative AI Engineering"],
   dailyDriver: "Fedora Silverblue (GNOME on Wayland)",
   sideQuest: "Building smooth GNOME Shell extensions",
-  offTheClock: "Chess ♟️ — E4 or D4, no mercy",
 };
 ```
 
