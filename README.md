@@ -98,5 +98,5 @@ const cr33p1ngp4ck3t = {
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f5d4,35:ff0080,70:7928ca,100:0d0221&height=120" width="100%" />
+  <!-- <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f5d4,35:ff0080,70:7928ca,100:0d0221&height=120" width="100%" /> -->
 </div>
