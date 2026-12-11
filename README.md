@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Cyberpunk Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,35:7928ca,70:ff0080,100:00f5d4&height=230&section=header&text=cr33p1ngp4ck3t&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Next.js%20%E2%80%A2%20Cloud%20%2B%20GenAI%20%E2%80%A2%20GNOME%20Hacker%20%E2%80%A2%20Chess&descSize=16&descAlignY=62&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,35:7928ca,70:ff0080,100:00f5d4&height=230&section=header&text=cr33p1ngp4ck3t&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Next.js%20%E2%80%A2%20Cloud%20%2B%20GenAI%20%E2%80%A2%20GNOMAXXING%20%E2%80%A2%20Chess&descSize=16&descAlignY=62&animation=twinkling" width="100%" />
 
 <!-- Neon Typing SVG -->
 <a href="https://git.io/typing-svg">
